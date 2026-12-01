@@ -13,9 +13,9 @@
     <!-- config for our rust wasm binary. go to https://trunkrs.dev/assets/#rust for more customization -->
     
 <script type="module">
-import init, * as bindings from '/ezchat-24ba0f2f2caadc86.js';
+import init, * as bindings from '/ezchat-c0fd19e5e8154bb6.js';
 
-const wasm = await init({ module_or_path: '/ezchat-3f412df8b5f7514a_bg.wasm' });
+const wasm = await init({ module_or_path: '/ezchat-c4d012d11881a7e1_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -131,7 +131,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
             }
         }
     </style>
-<link rel="modulepreload" href="/ezchat-24ba0f2f2caadc86.js" crossorigin="anonymous" integrity="sha384-9RxxwR+8+VL0TIicYBRXEZeRrg94HrdvXZ6SPXzlcsAeaU0SJLxKPl5LT0F+gJRX"><link rel="preload" href="/ezchat-3f412df8b5f7514a_bg.wasm" crossorigin="anonymous" integrity="sha384-0zFfMIUUlmwyZUw0Ke0QGcpqdRASVsMFDh8JqrhqaXJUmRq/29WoU4cZ03Gwzq4g" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="/ezchat-c0fd19e5e8154bb6.js" crossorigin="anonymous" integrity="sha384-BLj6cmPSevHreAhWl4qtepLjy2u0ZlgYjvTJz8NTDxsGR86wAfF1PgLhn5XeMlj6"><link rel="preload" href="/ezchat-c4d012d11881a7e1_bg.wasm" crossorigin="anonymous" integrity="sha384-P9mNJyio43Z8cSIsAy3mLC3mnf6ttakJXL6nkYr5scuquK9zWf0MmKefIswf0X+e" as="fetch" type="application/wasm"></head>
 
 <body>
     <!-- The WASM code will resize the canvas dynamically -->
