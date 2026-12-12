@@ -22,8 +22,9 @@ It also supports multi-agent assisted workflows for programming and project task
 ## Key Features
 
 ### 🤖 Multi-AI Support
+*   [x] **OpenAI GPT** supported. (Requires OpenAI API key)
 *   [x] **Google Gemini** supported.
-*   [x] **OpenAI ChatGPT** supported. (Requires OpenAI API key)
+*   [x] **Anthropic Claude** supported. (Requires Anthropic API key)
 *   [x] **XAI Grok** supported. (Requires XAI API key)
 
 ### 🎙️ Voice & Media
