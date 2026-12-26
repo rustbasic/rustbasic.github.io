@@ -8,7 +8,7 @@
 
 ### 🚀 Live Demo: [https://rustbasic.github.io/](https://rustbasic.github.io/)
 
-![ezChat Screenshot](ezchat-v082.png)
+![ezChat Screenshot](ezchat-v090.png)
 
 ## Overview
 
@@ -22,7 +22,7 @@ It also supports multi-agent assisted workflows for programming and project task
 ## Key Features
 
 ### 🤖 Multi-AI Support
-*   [x] **OpenAI GPT** supported. (Requires OpenAI API key)
+*   [x] **OpenAI GPT** supports API keys and, on Windows desktop, an eligible ChatGPT plan.
 *   [x] **Google Gemini** supported.
 *   [x] **Anthropic Claude** supported. (Requires Anthropic API key)
 *   [x] **XAI Grok** supported. (Requires XAI API key)
@@ -47,6 +47,18 @@ It also supports multi-agent assisted workflows for programming and project task
 *   [x] **Multi-Agent Workflows**: Coordinate multiple specialized agents for assisted project tasks.
 *   [x] Local/native builds can use deeper file and tool integration during development.
 *   [x] Optional auto-continue flow for longer assisted conversations.
+
+## Connecting to OpenAI
+
+Open **R-CHAT Settings → OpenAI Connection Setup**.
+
+* **API Key** — Choose a key, enter its optional Organization ID, and select **Apply**. Requests use your OpenAI API account.
+* **ChatGPT Plan** (Windows desktop) — Select **Continue with ChatGPT**, sign in through your browser, and allow plan usage. Return to ezChat and select **Apply**. Choose a model from the refreshed list in the left panel. For another account or workspace, select **Add account**.
+
+ChatGPT plan integration is currently available only in the native Windows build. The browser (WASM/PWA) build requires an API key to connect to OpenAI. We plan to add ChatGPT plan support to the WASM build when OpenAI officially supports browser-only plan integration without a separate backend.
+The selection applies to OpenAI chat in the main window and Agent windows. Plan mode supports text and compatible image inputs. Replies appear after the stream completes. Voice and image generation require switching to API Key mode. Signing out or hitting a plan limit does not switch to a saved API key.
+
+Windows protects ChatGPT credentials for the current Windows user under `%LOCALAPPDATA%\ezchat\chatgpt`. Use **Sign out** to clear the selected session. See [ChatGPT usage settings](https://chatgpt.com/settings/usage) to manage limits and [OpenAI's plan usage guide](https://developers.openai.com/siwc/token-sharing-open-source/preview-limitations) for current restrictions.
 
 ## Technical Stack
 *   **Language**: [Rust](https://www.rust-lang.org/)
